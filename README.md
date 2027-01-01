@@ -17,14 +17,14 @@ People paste Aadhaar numbers, phone numbers and addresses into chats all day. On
 - **Understands Hinglish.** It reads English, Hindi and a mix of both, even in one sentence.
 - **Catches numbers written as words,** such as "nau aath saat".
 - **Covers the details that matter in India:** Aadhaar, PAN, UPI, mobile, bank account, IFSC and email, with names, addresses, birth dates, cards and more when switched on.
-- **Keeps replies natural.** The user sees the real details, while the AI only ever saw placeholders.
+- **Keeps replies natural.** The user sees the real details, while the AI gets placeholders for everything Shield finds.
 - **Keeps a record** of what was hidden, where the message went and why.
-- **Deletes a person everywhere** in one request.
+- **Deletes everything it keeps about a person** in one request.
 - **Works in the browser too,** with a Chrome extension for ChatGPT.
 
 ## Results
 
-Measured on five sets of messages it had never seen: 1,171 personal details in total.
+Measured on five sealed sets of messages that were never read while improving it: 1,171 personal details of 14 kinds.
 
 | | DPDP Shield | Best of six browser extensions |
 |---|---|---|
